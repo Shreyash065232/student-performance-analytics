@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+cryptography
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+PyJWT
+pandas
+numpy
+scikit-learn
+joblib
+pytest
+httpx

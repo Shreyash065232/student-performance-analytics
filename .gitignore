@@ -1,0 +1,22 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment / secrets
+.env
+
+# Node
+node_modules/
+dist/
+
+# ML
+ml/data/*.csv
+*.joblib
+
+# OS / editor
+.DS_Store
+.vscode/
+*.db
